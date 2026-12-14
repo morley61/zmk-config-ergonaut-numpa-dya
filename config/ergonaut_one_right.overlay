@@ -49,8 +49,4 @@
             ;
     };
 };
-/* 元の42キー用物理レイアウト（Ergonaut One）を無効化して1つだけにする */
-&ergonaut_one_layout {
-    status = "disabled";
-};
 
