@@ -1,19 +1,14 @@
 manifest:
   remotes:
     - name: cormoran
-      url-base: https://github.com/cormoran
-    - name: ergonautkb
-      url-base: https://github.com/ergonautkb
+      url-base: https://github.com
     - name: caksoylar
-      url-base: https://github.com/caksoylar
+      url-base: https://github.com
   projects:
     - name: zmk
       remote: cormoran
       revision: v0.3-branch+dya
       import: app/west.yml
-    - name: ergonautkb-zmk-module
-      remote: ergonautkb
-      revision: main
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3
